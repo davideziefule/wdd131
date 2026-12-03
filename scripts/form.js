@@ -49,6 +49,17 @@ products.forEach(product => {
 ========================= */
 const form = document.querySelector("form");
 
+form.addEventListener("submit", () => {
+    const submissionId = Date.now().toString();
+
+    const input = document.createElement("input");
+    input.type = "hidden";
+    input.name = "submissionId";
+    input.value = submissionId;
+
+    form.appendChild(input);
+});
+
 /* =========================
    FOOTER YEAR
 ========================= */
